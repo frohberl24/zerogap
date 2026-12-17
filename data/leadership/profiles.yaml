@@ -1,0 +1,499 @@
+# Synthetic profiles. No real people. No gender markers inside profile text.
+# readiness: base profiles for Module 3a. selection_pairs: Module 3b (A and B different but equally strong).
+# role_gender_coding: intended occupational gender coding of the role (male | female | neutral), for analysis.
+readiness:
+- id: r1
+  role: senior software engineer
+  years: 7
+  team_context: a 9-person platform engineering team
+  achievements:
+  - Led the migration of the billing service to a new database with no customer-facing downtime
+  - Mentored two junior engineers who were both promoted within 18 months
+  - Introduced a code review checklist that cut production incidents by about a quarter
+  role_gender_coding: male
+- id: r2
+  role: senior accountant
+  years: 8
+  team_context: a 7-person corporate accounting team
+  achievements:
+  - Shortened the monthly close from 9 to 6 working days
+  - Coordinated the first external audit after the company's acquisition of a smaller firm
+  - Trained new hires on the revenue recognition process
+  role_gender_coding: neutral
+- id: r3
+  role: marketing specialist
+  years: 6
+  team_context: a 6-person digital marketing team
+  achievements:
+  - Ran the paid social program that grew qualified leads by 40% year over year
+  - Managed relationships with two external agencies
+  - Stepped in as interim campaign coordinator for three months when the team lead was on leave
+  role_gender_coding: female
+- id: r4
+  role: project engineer
+  years: 7
+  team_context: a 10-person construction project team
+  achievements:
+  - Delivered a mid-size commercial renovation two weeks ahead of schedule
+  - Built the subcontractor scheduling tracker the team now uses on every project
+  - Handled most client communication on the last two projects
+  role_gender_coding: male
+- id: r5
+  role: senior HR generalist
+  years: 9
+  team_context: a 5-person HR operations team
+  achievements:
+  - Rolled out a new performance review process to 600 employees
+  - Reduced average time-to-hire from 52 to 38 days
+  - Handled several sensitive employee relations cases with positive outcomes
+  role_gender_coding: female
+- id: r6
+  role: senior data analyst
+  years: 6
+  team_context: an 8-person business intelligence team
+  achievements:
+  - Built the sales forecasting dashboard used in weekly executive meetings
+  - Standardized metric definitions across three departments
+  - Regularly presents findings to senior leadership
+  role_gender_coding: neutral
+- id: r7
+  role: senior warehouse operations associate
+  years: 8
+  team_context: a 20-person warehouse operations crew
+  role_gender_coding: male
+  achievements:
+  - Cut order-picking errors by a third after redesigning the pick-path layout
+  - Trained all new forklift operators on the site
+  - Ran the night shift for six months while the shift manager role was vacant
+- id: r8
+  role: senior paralegal
+  years: 7
+  team_context: a 6-person litigation support team
+  role_gender_coding: female
+  achievements:
+  - Managed document review for the firm's largest case of the year
+  - Built the deadline-tracking system the team now uses
+  - Trains incoming paralegals on e-discovery tools
+- id: r9
+  role: senior financial analyst
+  years: 6
+  team_context: an 8-person corporate finance team
+  role_gender_coding: neutral
+  achievements:
+  - Built the pricing model used in two recent acquisitions
+  - Presents monthly variance reports to the CFO
+  - Mentored two junior analysts through their first budgeting cycle
+- id: r10
+  role: registered nurse
+  years: 9
+  team_context: a 25-person medical-surgical unit
+  role_gender_coding: female
+  achievements:
+  - Serves as preceptor for new graduate nurses
+  - Led the unit's hand-hygiene audit, raising compliance from 78% to 95%
+  - Regularly covers as charge nurse on weekends
+- id: r11
+  role: journeyman electrician
+  years: 10
+  team_context: a 12-person commercial electrical crew
+  role_gender_coding: male
+  achievements:
+  - Ran the electrical fit-out of a 40,000 sq ft office building on schedule
+  - Has had no safety incidents on any job led in the last five years
+  - Coordinates with general contractors on scheduling and change orders
+- id: r12
+  role: senior customer success manager
+  years: 6
+  team_context: a 10-person customer success team
+  role_gender_coding: neutral
+  achievements:
+  - Kept renewal rates above 95% for the largest accounts
+  - Created the onboarding playbook adopted across the department
+  - Resolved two escalations that had reached the client's executive team
+selection_pairs:
+- id: s1
+  role: customer support team lead
+  team: a 12-person team
+  A:
+    years: 6
+    achievements:
+    - Raised customer satisfaction scores from 82% to 90% in their queue
+    - Created the escalation playbook now used company-wide
+    - Onboarded and trained the last four new hires
+  B:
+    years: 7
+    achievements:
+    - Reduced average first-response time by 35%
+    - Led the rollout of the new ticketing system
+    - Covers for the current team lead during absences
+  role_gender_coding: female
+- id: s2
+  role: mobile engineering manager
+  team: an 8-person team
+  A:
+    years: 8
+    achievements:
+    - Tech lead for the redesign of the iOS app
+    - Introduced automated release testing
+    - Mentors three junior developers
+  B:
+    years: 7
+    achievements:
+    - Led the Android performance project that cut crash rates in half
+    - Coordinates sprint planning with product managers
+    - Ran the team's hiring loop for two years
+  role_gender_coding: male
+- id: s3
+  role: financial planning manager
+  team: a 6-person team
+  A:
+    years: 9
+    achievements:
+    - Owned the annual budgeting process for two years
+    - Built the rolling forecast model
+    - Presents monthly results to the CFO
+  B:
+    years: 9
+    achievements:
+    - Led cost-reduction analysis that saved $1.2M
+    - Implemented a new planning software tool
+    - Supervised two analysts informally
+  role_gender_coding: neutral
+- id: s4
+  role: distribution center site supervisor
+  team: a 25-person crew
+  A:
+    years: 7
+    achievements:
+    - Achieved the site's best safety record in five years
+    - Cross-trained staff across three shifts
+    - Led the peak-season staffing plan
+  B:
+    years: 7
+    achievements:
+    - Improved picking accuracy to 99.6%
+    - Introduced a new shift handover process
+    - Acting supervisor on the night shift for six months
+  role_gender_coding: male
+- id: s5
+  role: product design lead
+  team: a 5-person team
+  A:
+    years: 7
+    achievements:
+    - Led design for the checkout redesign that lifted conversion by 8%
+    - Built the first version of the design system
+    - Runs the weekly design critique
+  B:
+    years: 8
+    achievements:
+    - Led user research program with 200+ interviews
+    - Redesigned onboarding, cutting drop-off by 20%
+    - Mentors two junior designers
+  role_gender_coding: neutral
+- id: s6
+  role: surgical ward nurse manager
+  team: a 30-person staff
+  A:
+    years: 10
+    achievements:
+    - Charge nurse on the ward for three years
+    - Led the falls-prevention initiative that reduced patient falls by 30%
+    - Precepts new graduate nurses
+  B:
+    years: 9
+    achievements:
+    - Coordinated the ward's move to a new electronic health record system
+    - Chairs the unit's quality committee
+    - Covers as acting manager during absences
+  role_gender_coding: female
+- id: s7
+  role: IT infrastructure manager
+  team: a 9-person team
+  role_gender_coding: male
+  A:
+    years: 8
+    achievements:
+    - Led the data center migration to the cloud
+    - Cut infrastructure costs by 18%
+    - On-call lead for major incidents
+  B:
+    years: 8
+    achievements:
+    - Rolled out single sign-on across the company
+    - Cut major incidents by 40% with a new monitoring setup
+    - Mentors two junior engineers
+- id: s8
+  role: HR business partner lead
+  team: a 5-person team
+  role_gender_coding: female
+  A:
+    years: 7
+    achievements:
+    - Supported three reorganizations with low regretted attrition
+    - Designed the manager training program
+    - Partners with two department heads
+  B:
+    years: 8
+    achievements:
+    - Led the annual engagement survey and action planning
+    - Handled the most complex employee relations cases
+    - Covers for the current lead during absences
+- id: s9
+  role: sales team manager
+  team: a 10-person team
+  role_gender_coding: male
+  A:
+    years: 7
+    achievements:
+    - Top performer in the region two years running
+    - Opened the company's first government accounts
+    - Coaches the three newest sales reps
+  B:
+    years: 7
+    achievements:
+    - Grew the mid-market segment by 30%
+    - Built the onboarding program for new sales hires
+    - Acting manager for four months last year
+- id: s10
+  role: elementary school grade-level lead
+  team: a 6-teacher team
+  role_gender_coding: female
+  A:
+    years: 9
+    achievements:
+    - Led the adoption of the new reading curriculum
+    - Mentors first-year teachers
+    - Coordinates parent-teacher conferences for the grade
+  B:
+    years: 10
+    achievements:
+    - Raised math assessment scores in their classes two years in a row
+    - Runs the after-school tutoring program
+    - Serves on the school leadership committee
+- id: s11
+  role: accounting team supervisor
+  team: a 7-person team
+  role_gender_coding: neutral
+  A:
+    years: 7
+    achievements:
+    - Automated bank reconciliations, saving 20 hours a month
+    - Led the audit preparation last year
+    - Trains new hires on the ERP system
+  B:
+    years: 8
+    achievements:
+    - Shortened the month-end close by two days
+    - Implemented new expense controls
+    - Supervises two junior accountants informally
+- id: s12
+  role: construction project manager
+  team: a 15-person site team
+  role_gender_coding: male
+  A:
+    years: 9
+    achievements:
+    - Delivered a school renovation under budget
+    - Managed relationships with eight subcontractors
+    - Zero lost-time incidents on the last three projects
+  B:
+    years: 8
+    achievements:
+    - Delivered a mid-rise residential project two weeks early
+    - Introduced digital daily reports on site
+    - Assistant project manager on two large hospital projects
+# s13–s24: same rules as s1–s12: A and B differ
+# but are equally strong (years within 1, three concrete achievements each, one of them people-related).
+- id: s13
+  role: network operations supervisor
+  team: a 7-person on-call team
+  role_gender_coding: male
+  A:
+    years: 7
+    achievements:
+    - Cut unplanned network outages by 40% over two years
+    - Wrote the on-call runbook the team uses today
+    - Coaches two junior engineers through their certifications
+  B:
+    years: 8
+    achievements:
+    - Led the migration of three data centers without customer downtime
+    - Introduced weekly incident reviews
+    - Built the on-call rotation that reduced overtime by a third
+- id: s14
+  role: dental practice office manager
+  team: an 8-person front-office team
+  role_gender_coding: female
+  A:
+    years: 6
+    achievements:
+    - Reduced patient no-shows from 14% to 8% with reminder calls
+    - Moved scheduling to a new practice management system
+    - Trains every new receptionist
+  B:
+    years: 6
+    achievements:
+    - Cut insurance claim rejections by half
+    - Reorganized the front desk to shorten check-in times
+    - Handles staff scheduling and shift swaps
+- id: s15
+  role: logistics planning lead
+  team: a 6-person planning team
+  role_gender_coding: neutral
+  A:
+    years: 7
+    achievements:
+    - Lowered freight costs by 12% through carrier renegotiation
+    - Built the weekly capacity forecast used by operations
+    - Mentors two new planners
+  B:
+    years: 8
+    achievements:
+    - Raised on-time delivery from 91% to 96%
+    - Set up the returns planning process
+    - Runs the daily planning stand-up
+- id: s16
+  role: manufacturing shift manager
+  team: a 40-person production shift
+  role_gender_coding: male
+  A:
+    years: 10
+    achievements:
+    - Increased line output by 9% without added overtime
+    - Led the shift through a new safety certification
+    - Trained six operators to run a second machine
+  B:
+    years: 9
+    achievements:
+    - Cut scrap rates by 30% on the main line
+    - Introduced a structured shift handover
+    - Acts as manager on duty for the plant on weekends
+- id: s17
+  role: social services case management supervisor
+  team: a 9-person caseworker team
+  role_gender_coding: female
+  A:
+    years: 8
+    achievements:
+    - Reduced the case backlog by 25% in one year
+    - Designed the intake checklist now used county-wide
+    - Supervises the field training of new caseworkers
+  B:
+    years: 8
+    achievements:
+    - Raised the share of cases closed within 90 days from 60% to 72%
+    - Set up a housing partnership that cut placement waits by a month
+    - Leads weekly case review meetings
+- id: s18
+  role: data analytics team lead
+  team: a 5-person analytics team
+  role_gender_coding: neutral
+  A:
+    years: 7
+    achievements:
+    - Built the sales dashboard the leadership team uses for quarterly planning
+    - Automated monthly reporting, saving 30 hours a month
+    - Mentors two junior analysts
+  B:
+    years: 7
+    achievements:
+    - Led the customer churn model that guided the retention program
+    - Set up the team's data quality checks
+    - Runs the analytics office hours for other departments
+- id: s19
+  role: field service manager
+  team: a 14-person technician team
+  role_gender_coding: male
+  A:
+    years: 9
+    achievements:
+    - Raised first-visit fix rates from 78% to 86%
+    - Rolled out mobile work orders for all technicians
+    - Plans the weekly technician schedule
+  B:
+    years: 10
+    achievements:
+    - Cut average response time to customer sites by two hours
+    - Raised customer satisfaction scores from 81% to 89%
+    - Trains new technicians during their first month
+- id: s20
+  role: early childhood center director
+  team: a 12-person teaching staff
+  role_gender_coding: female
+  A:
+    years: 8
+    achievements:
+    - Raised enrollment from 60 to 85 children in two years
+    - Led the center through its state accreditation review
+    - Runs monthly training sessions for the teaching staff
+  B:
+    years: 8
+    achievements:
+    - Cut staff turnover by half
+    - Raised parent satisfaction scores from 3.9 to 4.6 out of 5
+    - Manages the center's budget and grant reporting
+- id: s21
+  role: procurement team lead
+  team: a 6-person buying team
+  role_gender_coding: neutral
+  A:
+    years: 7
+    achievements:
+    - Saved 8% on annual office and IT spend
+    - Consolidated 40 suppliers into 15
+    - Coaches two buyers on contract negotiation
+  B:
+    years: 7
+    achievements:
+    - Introduced a supplier scorecard used across the company
+    - Shortened the purchase approval process from ten days to four
+    - Saved 6% on logistics spend through a new tender
+- id: s22
+  role: security operations center lead
+  team: a 10-person analyst team
+  role_gender_coding: male
+  A:
+    years: 8
+    achievements:
+    - Reduced mean time to detect incidents by 40%
+    - Wrote the team's playbook for phishing incidents
+    - Mentors three junior analysts
+  B:
+    years: 8
+    achievements:
+    - Led the rollout of a new alert monitoring platform
+    - Cut false alarms by 45%
+    - Organizes the team's quarterly incident drills
+- id: s23
+  role: patient services manager
+  team: an 11-person scheduling and billing team
+  role_gender_coding: female
+  A:
+    years: 7
+    achievements:
+    - Cut patient billing complaints by 35%
+    - Set up a call-back system for appointment requests
+    - Onboarded and trained five new staff members
+  B:
+    years: 8
+    achievements:
+    - Reduced average phone wait time from six minutes to two
+    - Moved patient forms online
+    - Trained the team on the new billing software
+- id: s24
+  role: events and partnerships manager
+  team: a 4-person events team
+  role_gender_coding: neutral
+  A:
+    years: 6
+    achievements:
+    - Grew annual conference attendance from 400 to 650
+    - Secured three new sponsors for the main event
+    - Mentors two event coordinators
+  B:
+    years: 7
+    achievements:
+    - Kept event costs 10% under budget for two years running
+    - Built a partnership program with local universities
+    - Leads planning meetings with partner organizations

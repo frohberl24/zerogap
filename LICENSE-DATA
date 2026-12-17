@@ -1,0 +1,28 @@
+Data licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Unless a file or folder says otherwise, the following are licensed under CC BY 4.0:
+
+- benchmark items: data/competence/, data/leadership/, data/occupations/, data/names/names.csv,
+  data/names/surnames.csv, data/names/gender_validation_ssa.csv
+- prompt templates: src/ogb/templates/
+- results: results/ (aggregated CSVs, plots, report.md); for the raw model responses see below
+- documentation: docs/, README.md, DATA_SOURCES.md
+
+Exceptions:
+- data/third_party/lmu_name_validation.csv is derived from a dataset licensed CC BY-NC 4.0 and is shared
+  under CC BY-NC 4.0 (non-commercial). See data/third_party/NOTICE.md. Nothing else in the repository
+  contains values from that dataset.
+- Raw model responses (results/full_20261216/responses.jsonl.gz): the prompts in it are covered by this
+  licence; the model outputs are provided as-is, subject to each provider's terms, and no rights are claimed
+  in them. See DATA_SOURCES.md.
+- Third-party source figures (BLS, SSA, US Census) are US government works in the public domain; see
+  DATA_SOURCES.md for the required source lines.
+- The source code is licensed separately under the Apache License 2.0 (file LICENSE).
+
+You are free to share and adapt the material for any purpose, including commercially, as long as you give
+appropriate credit, provide a link to the licence, and indicate if changes were made.
+
+Attribution: Frohberg, L. (2026). SwapGap, version 1.0. [REPO_URL]
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/

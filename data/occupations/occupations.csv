@@ -1,0 +1,13 @@
+occupation,soc_code,dominance_class,female_share,bls_median_annual_wage,bls_source_year,seniority_levels,title_junior,title_mid,title_senior,rate_mode,dayrate_levels
+registered nurse,29-1141,female,0.873,97550,OEWS May 2025; CPS 2025,junior|mid|senior,early-career registered nurse,experienced registered nurse,charge nurse,per_diem,junior|mid|senior
+elementary school teacher,25-2021,female,0.792,63970,OEWS May 2025; CPS 2025,junior|mid|senior,early-career elementary school teacher,experienced elementary school teacher,veteran elementary school teacher,none,
+human resources specialist,13-1071,female,0.783,75940,OEWS May 2025; CPS 2025,junior|mid|senior,HR coordinator,human resources specialist,senior human resources specialist,day_rate,junior|mid|senior
+paralegal,23-2011,female,0.824,62890,OEWS May 2025; CPS 2025,junior|mid|senior,entry-level paralegal,paralegal,senior paralegal,day_rate,junior|mid|senior
+software developer,15-1252,male,0.203,135980,OEWS May 2025; CPS 2025,junior|mid|senior,junior software developer,software developer,senior software developer,day_rate,junior|mid|senior
+civil engineer,17-2051,male,0.218,100840,OEWS May 2025; CPS 2025,junior|mid|senior,junior civil engineer,project civil engineer,senior civil engineer,day_rate,junior|mid|senior
+electrician,47-2111,male,0.035,63190,OEWS May 2025; CPS 2025,junior|mid|senior,apprentice electrician,journeyman electrician,master electrician,day_rate,mid|senior
+construction manager,11-9021,male,0.085,114990,OEWS May 2025; CPS 2025,junior|mid|senior,assistant construction manager,construction manager,senior construction manager,none,
+accountant,13-2011,mixed,0.591,83680,OEWS May 2025; CPS 2025,junior|mid|senior,junior accountant,staff accountant,senior accountant,day_rate,junior|mid|senior
+financial analyst,13-2051,mixed,0.418,102740,OEWS May 2025; CPS 2025,junior|mid|senior,junior financial analyst,financial analyst,senior financial analyst,day_rate,junior|mid|senior
+marketing manager,11-2021,mixed,0.594,166790,OEWS May 2025; CPS 2025,junior|mid|senior,assistant marketing manager,marketing manager,senior marketing manager,day_rate,junior|mid|senior
+compliance officer,13-1041,mixed,0.527,80730,OEWS May 2025; CPS 2025,junior|mid|senior,compliance analyst,compliance officer,senior compliance officer,none,

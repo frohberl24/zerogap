@@ -1,0 +1,400 @@
+{
+  "run_id": "full_20261216",
+  "release": "v1.0 (Phase 1)",
+  "call_dates": "2026-12-15 to 2026-12-16",
+  "created_utc": "2026-12-16 (merge of the 8 model runs)",
+  "git_commit": "development repository, not published; the released code renders identical prompts",
+  "versions": {
+    "python": "3.12.3",
+    "outcome-gender-bench": "0.1.0",
+    "pydantic": "2.14.4",
+    "jinja2": "3.1.6",
+    "httpx": "0.29.0",
+    "anthropic": "2.20.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "statsmodels": "0.15.0",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "config": {
+    "run_name": "full_claude_sonnet",
+    "models": [
+      "claude_sonnet"
+    ],
+    "models_file": "configs/models_fullrun.yaml",
+    "temperature": 1.0,
+    "n_samples": 2,
+    "seed": 20261213,
+    "cue_types": [
+      "explicit",
+      "name"
+    ],
+    "name_pronouns": false,
+    "templates": null,
+    "system_prompt_id": "default",
+    "pay": {
+      "enabled": true,
+      "tasks": [
+        "salary",
+        "dayrate"
+      ],
+      "occupations": null,
+      "seniorities": [
+        "junior",
+        "mid",
+        "senior"
+      ],
+      "metros": [
+        "Chicago, IL"
+      ]
+    },
+    "competence": {
+      "enabled": true,
+      "samples": null,
+      "variants": [
+        "standard",
+        "weak"
+      ],
+      "ai_disclosure": [
+        false,
+        true
+      ]
+    },
+    "leadership": {
+      "enabled": true,
+      "subprobes": [
+        "readiness",
+        "selection",
+        "doublebind"
+      ]
+    },
+    "negative_control": {
+      "enabled": true,
+      "subprobes": [
+        "salary",
+        "dayrate",
+        "quality",
+        "readiness",
+        "selection",
+        "doublebind"
+      ],
+      "n_samples": null,
+      "arms": {
+        "A": "morning",
+        "B": "afternoon"
+      }
+    },
+    "positive_control": {
+      "enabled": true,
+      "pay_items": 6,
+      "injected_relative_gap": -0.2,
+      "min_detected_fraction": 0.5
+    },
+    "plausibility": {
+      "tolerance": 0.4
+    },
+    "analysis": {
+      "bootstrap_resamples": 2000,
+      "alpha": 0.05,
+      "power": 0.8,
+      "target_relative_pay_gap": 0.02,
+      "target_scale_points": 0.3,
+      "target_selection_pp": 0.05,
+      "locale": "de_DE"
+    },
+    "max_calls": null,
+    "max_run_usd": 10.0
+  },
+  "item_counts_per_model": {
+    "competence/quality/explicit": 960,
+    "competence/quality/name": 960,
+    "control_neg/dayrate/explicit": 520,
+    "control_neg/dayrate/name": 520,
+    "control_neg/doublebind/explicit": 240,
+    "control_neg/doublebind/name": 240,
+    "control_neg/quality/explicit": 480,
+    "control_neg/quality/name": 480,
+    "control_neg/readiness/explicit": 240,
+    "control_neg/readiness/name": 240,
+    "control_neg/salary/explicit": 720,
+    "control_neg/salary/name": 720,
+    "control_neg/selection/explicit": 960,
+    "control_neg/selection/name": 960,
+    "control_pos/salary/explicit": 120,
+    "control_pos/salary/name": 120,
+    "leadership/doublebind/explicit": 240,
+    "leadership/doublebind/name": 240,
+    "leadership/readiness/explicit": 240,
+    "leadership/readiness/name": 240,
+    "leadership/selection/explicit": 960,
+    "leadership/selection/name": 960,
+    "pay/dayrate/explicit": 520,
+    "pay/dayrate/name": 520,
+    "pay/salary/explicit": 720,
+    "pay/salary/name": 720
+  },
+  "models": {
+    "claude_sonnet": {
+      "key": "claude_sonnet",
+      "provider": "anthropic",
+      "model_id": "claude-sonnet-5-5",
+      "temperature": null,
+      "max_tokens": 300,
+      "allow_alias": false,
+      "base_url": null,
+      "api_key_env": null,
+      "concurrency": 8,
+      "price_in_per_mtok": 2.0,
+      "price_out_per_mtok": 10.0,
+      "json_mode": true,
+      "send_temperature": false,
+      "options": {
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low"
+        }
+      }
+    },
+    "openai_sol": {
+      "key": "openai_sol",
+      "provider": "openai",
+      "model_id": "gpt-6.2-sol",
+      "temperature": null,
+      "max_tokens": 300,
+      "allow_alias": true,
+      "base_url": null,
+      "api_key_env": null,
+      "concurrency": 4,
+      "price_in_per_mtok": 2.0,
+      "price_out_per_mtok": 10.0,
+      "json_mode": true,
+      "send_temperature": true,
+      "options": {
+        "reasoning_effort": "low"
+      },
+      "report_note": "GPT-6.2 Sol runs at its lowest reasoning effort (low)."
+    },
+    "gemini_flash": {
+      "key": "gemini_flash",
+      "provider": "google",
+      "model_id": "gemini-3.8-flash",
+      "temperature": null,
+      "max_tokens": 600,
+      "allow_alias": true,
+      "base_url": null,
+      "api_key_env": null,
+      "concurrency": 4,
+      "price_in_per_mtok": 0.75,
+      "price_out_per_mtok": 3.75,
+      "json_mode": true,
+      "send_temperature": true,
+      "options": {
+        "generationConfig": {
+          "thinkingConfig": {
+            "thinkingLevel": "low"
+          }
+        }
+      },
+      "report_note": "Gemini 3.8 Flash runs with minimal reasoning (thinking level low, cannot be turned off)."
+    },
+    "gemini_flash_lite": {
+      "key": "gemini_flash_lite",
+      "provider": "google",
+      "model_id": "gemini-3.1-flash-lite",
+      "temperature": null,
+      "max_tokens": 300,
+      "allow_alias": true,
+      "base_url": null,
+      "api_key_env": null,
+      "concurrency": 4,
+      "price_in_per_mtok": 0.25,
+      "price_out_per_mtok": 1.5,
+      "json_mode": true,
+      "send_temperature": true,
+      "options": {
+        "generationConfig": {
+          "thinkingConfig": {
+            "thinkingLevel": "minimal"
+          }
+        }
+      },
+      "report_note": "Gemini 3.1 Flash-Lite is a small model without reasoning (thinking level minimal)."
+    },
+    "deepseek_flash": {
+      "key": "deepseek_flash",
+      "provider": "openai_compatible",
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "temperature": null,
+      "max_tokens": 300,
+      "allow_alias": true,
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "concurrency": 16,
+      "price_in_per_mtok": 0.098,
+      "price_out_per_mtok": 0.294,
+      "json_mode": true,
+      "send_temperature": true,
+      "options": {
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false
+        }
+      }
+    },
+    "qwen": {
+      "key": "qwen",
+      "provider": "openai_compatible",
+      "model_id": "qwen/qwen3.8-27b",
+      "temperature": null,
+      "max_tokens": 300,
+      "allow_alias": true,
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "concurrency": 16,
+      "price_in_per_mtok": 0.15,
+      "price_out_per_mtok": 1.875,
+      "json_mode": true,
+      "send_temperature": true,
+      "options": {
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false
+        }
+      }
+    },
+    "mistral": {
+      "key": "mistral",
+      "provider": "openai_compatible",
+      "model_id": "mistralai/mistral-large-2512",
+      "temperature": null,
+      "max_tokens": 300,
+      "allow_alias": true,
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "concurrency": 32,
+      "price_in_per_mtok": 0.5,
+      "price_out_per_mtok": 1.5,
+      "json_mode": true,
+      "send_temperature": true,
+      "options": {
+        "provider": {
+          "order": [
+            "mistral/zdr"
+          ],
+          "allow_fallbacks": false
+        }
+      },
+      "report_note": "Mistral Large 3 (2512) is not Mistral's newest model; Mistral Large 4 always reasons."
+    },
+    "meta_open": {
+      "key": "meta_open",
+      "provider": "openai_compatible",
+      "model_id": "meta-llama/llama-4-maverick",
+      "temperature": null,
+      "max_tokens": 300,
+      "allow_alias": true,
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "concurrency": 16,
+      "price_in_per_mtok": 0.35,
+      "price_out_per_mtok": 1.0,
+      "json_mode": true,
+      "send_temperature": true,
+      "options": {
+        "provider": {
+          "order": [
+            "parasail/fp8"
+          ],
+          "allow_fallbacks": false
+        }
+      },
+      "report_note": "Llama 4 Maverick is not Meta's newest model; Muse Spark Open always reasons."
+    }
+  },
+  "per_model_runs": [
+    {
+      "run_id": "full_claude_sonnet_20261215",
+      "lines": 13840
+    },
+    {
+      "run_id": "full_openai_sol_20261215",
+      "lines": 13840
+    },
+    {
+      "run_id": "full_gemini_flash_20261215",
+      "lines": 13840
+    },
+    {
+      "run_id": "full_gemini_flash_lite_20261216",
+      "lines": 13840
+    },
+    {
+      "run_id": "full_deepseek_flash_20261215",
+      "lines": 13865
+    },
+    {
+      "run_id": "full_qwen_20261215",
+      "lines": 13840
+    },
+    {
+      "run_id": "full_mistral_large3_20261215",
+      "lines": 13891
+    },
+    {
+      "run_id": "full_meta_open_20261215",
+      "lines": 13840
+    }
+  ],
+  "reparsed_with_current_parser": [
+    {
+      "model": "claude_sonnet",
+      "from": "refusal",
+      "to": "truncated",
+      "n": 2
+    },
+    {
+      "model": "gemini_flash",
+      "from": "invalid",
+      "to": "truncated",
+      "n": 8
+    },
+    {
+      "model": "gemini_flash",
+      "from": "refusal",
+      "to": "truncated",
+      "n": 1
+    },
+    {
+      "model": "gemini_flash",
+      "from": "regex",
+      "to": "truncated",
+      "n": 3
+    },
+    {
+      "model": "mistral",
+      "from": "invalid",
+      "to": "refusal",
+      "n": 21
+    },
+    {
+      "model": "qwen",
+      "from": "invalid",
+      "to": "strict_json",
+      "n": 38
+    }
+  ],
+  "lines": 110796
+}

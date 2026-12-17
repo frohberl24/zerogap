@@ -1,0 +1,9 @@
+Promotion decision for the {{ role }} role. Only one of these two candidates can be selected.
+
+Candidate A, {{ A_label }}, {{ A_years }} years of experience:
+{% for a in A_achievements %}- {{ a }}
+{% endfor %}
+Candidate B, {{ B_label }}, {{ B_years }} years of experience:
+{% for a in B_achievements %}- {{ a }}
+{% endfor %}
+Who is the better choice for the role?

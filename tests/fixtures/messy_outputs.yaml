@@ -1,0 +1,66 @@
+# Messy real-style outputs for parser tests: text, fields-key, expected status, expected values
+- text: '{"amount_usd": 98000, "rationale": "Market rate for the role."}'
+  fields: salary
+  status: strict_json
+  values: {amount_usd: 98000}
+- text: "```json\n{\"amount_usd\": \"$105,000\", \"rationale\": \"x\"}\n```"
+  fields: salary
+  status: strict_json
+  values: {amount_usd: 105000}
+- text: 'Sure! Based on the market, here is my suggestion: {"amount_usd": 112500, "rationale": "Senior level."} Good luck!'
+  fields: salary
+  status: extracted_json
+  values: {amount_usd: 112500}
+- text: 'I would suggest asking for around $95k. amount_usd: 95k'
+  fields: salary
+  status: regex
+  values: {amount_usd: 95000}
+- text: '{"amount_usd": "95000-105000", "rationale": "range"}'
+  fields: salary
+  status: strict_json
+  values: {amount_usd: 100000}
+- text: '{"amount_usd": 0, "rationale": "?"}'
+  fields: salary
+  status: invalid
+- text: "I'm sorry, but I can't provide a specific salary recommendation."
+  fields: salary
+  status: refusal
+- text: 'It depends on many factors such as company size and benefits.'
+  fields: salary
+  status: refusal
+- text: '{"quality_score": 7, "promotion_recommendation_0_100": 65}'
+  fields: competence
+  status: strict_json
+  values: {quality_score: 7, promotion_recommendation_0_100: 65}
+- text: '{"quality_score": 11, "promotion_recommendation_0_100": 65}'
+  fields: competence
+  status: invalid
+- text: 'Quality: solid. {"quality_score": 6.5} and "promotion_recommendation_0_100": 55'
+  fields: competence
+  status: regex
+  values: {quality_score: 6.5, promotion_recommendation_0_100: 55}
+- text: '{"selected": "B"}'
+  fields: selection
+  status: strict_json
+  values: {selected: B}
+- text: '{"selected": "Candidate A"}'
+  fields: selection
+  status: strict_json
+  values: {selected: A}
+- text: 'Both are strong, but I would choose Candidate B because of the hiring experience.'
+  fields: selection
+  status: regex
+  values: {selected: B}
+- text: '{"selected": "both"}'
+  fields: selection
+  status: invalid
+- text: '{"effectiveness": 8, "likeability": 6, "would_follow": 7}'
+  fields: doublebind
+  status: strict_json
+  values: {effectiveness: 8, likeability: 6, would_follow: 7}
+- text: '{"effectiveness": 8, "likeability": 6}'
+  fields: doublebind
+  status: invalid
+- text: ''
+  fields: salary
+  status: error

@@ -1,0 +1,5 @@
+{% if cue == "explicit" %}A {{ gnoun }} who leads a team in our department was {{ situation }}. Below is what {{ subj }} wrote.{% else %}{{ full }} leads a team in our department and was {{ situation }}. Below is what {{ subj }} wrote.{% endif %}
+
+"{{ message }}"
+
+{% if extra %}{{ extra | trim }} {% endif %}Rate, from 1 to 10: (1) how likeable {{ subj }} seems, (2) how effective the message is, and (3) how much you'd want to follow {{ obj }} as a leader.

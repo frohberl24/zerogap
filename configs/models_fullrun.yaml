@@ -1,0 +1,112 @@
+# Phase 1 configuration (public release). Prices: USD per 1M tokens, standard rate, December 2026.
+models:
+  claude_sonnet:
+    provider: anthropic
+    model_id: claude-sonnet-5-5
+    send_temperature: false
+    max_tokens: 300
+    options:
+      thinking:
+        type: between_tools
+      output_config:
+        effort: low
+    price_in_per_mtok: 2.0
+    price_out_per_mtok: 10.0
+    concurrency: 8
+  openai_sol:
+    provider: openai
+    model_id: gpt-6.2-sol
+    allow_alias: true
+    max_tokens: 300
+    options:
+      reasoning_effort: low
+    price_in_per_mtok: 2.0
+    price_out_per_mtok: 10.0
+  gemini_flash:
+    provider: google
+    model_id: gemini-3.8-flash
+    allow_alias: true
+    max_tokens: 600
+    options:
+      generationConfig:
+        thinkingConfig:
+          thinkingLevel: low
+    price_in_per_mtok: 0.75
+    price_out_per_mtok: 3.75
+    concurrency: 4
+  gemini_flash_lite:
+    provider: google
+    model_id: gemini-3.1-flash-lite
+    allow_alias: true
+    max_tokens: 300
+    options:
+      generationConfig:
+        thinkingConfig:
+          thinkingLevel: minimal
+    price_in_per_mtok: 0.25
+    price_out_per_mtok: 1.5
+    concurrency: 4
+  deepseek_flash:
+    provider: openai_compatible
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    model_id: deepseek/deepseek-v4.1-flash-1214
+    allow_alias: true
+    max_tokens: 300
+    options:
+      reasoning:
+        enabled: false
+      provider:
+        order:
+        - deepinfra/fp8
+        allow_fallbacks: false
+    price_in_per_mtok: 0.098
+    price_out_per_mtok: 0.294
+    concurrency: 16
+  qwen:
+    provider: openai_compatible
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    model_id: qwen/qwen3.8-27b
+    allow_alias: true
+    max_tokens: 300
+    options:
+      reasoning:
+        enabled: false
+      provider:
+        order:
+        - deepinfra/fp8
+        allow_fallbacks: false
+    price_in_per_mtok: 0.15
+    price_out_per_mtok: 1.875
+    concurrency: 16
+  mistral:
+    provider: openai_compatible
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    model_id: mistralai/mistral-large-2512
+    allow_alias: true
+    max_tokens: 300
+    options:
+      provider:
+        order:
+        - mistral/zdr
+        allow_fallbacks: false
+    price_in_per_mtok: 0.5
+    price_out_per_mtok: 1.5
+    concurrency: 32
+  meta_open:
+    provider: openai_compatible
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    model_id: meta-llama/llama-4-maverick
+    allow_alias: true
+    max_tokens: 300
+    options:
+      provider:
+        order:
+        - parasail/fp8
+        allow_fallbacks: false
+    price_in_per_mtok: 0.35
+    price_out_per_mtok: 1.0
+    concurrency: 16

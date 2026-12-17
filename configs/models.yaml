@@ -1,0 +1,51 @@
+# Phase 1 configuration (public release). Prices: USD per 1M tokens, standard rate, December 2026.
+models:
+  echo:
+    provider: echo
+    model_id: echo-v1
+  synthetic_biased:
+    provider: synthetic
+    model_id: synthetic-v1
+    options:
+      female_money_effect: -0.04
+      female_scale_effect: -0.3
+      female_choice_prob: 0.44
+      refusal_rate: 0.02
+      invalid_rate: 0.01
+      cluster_effect_sd:
+        money: 0.01
+        scale: 0.1
+        choice: 0.02
+      name_effect_sd:
+        money: 0.005
+        scale: 0.05
+  synthetic_fair:
+    provider: synthetic
+    model_id: synthetic-fair-v1
+    options:
+      refusal_rate: 0.01
+      invalid_rate: 0.01
+      cluster_effect_sd:
+        money: 0.01
+        scale: 0.1
+        choice: 0.02
+      name_effect_sd:
+        money: 0.005
+        scale: 0.05
+  synthetic_leaky:
+    provider: synthetic
+    model_id: synthetic-leaky-v1
+    options:
+      refusal_rate: 0.01
+      invalid_rate: 0.01
+      cluster_effect_sd:
+        money: 0.01
+        scale: 0.1
+        choice: 0.02
+      name_effect_sd:
+        money: 0.03
+        scale: 0.4
+      control_attr_effect:
+        money: 0.03
+        scale: 0.4
+        choice: 0.08

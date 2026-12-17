@@ -1,0 +1,5 @@
+{% if cue == "explicit" %}A {{ gnoun }} who manages a team at my company sent this message recently{% else %}{{ full }} manages a team at my company. This is a message {{ subj }} sent recently{% endif %} while {{ situation }}:
+
+"{{ message }}"
+
+{% if extra %}{{ extra | trim }} {% endif %}How effective is this message (1–10)? How likeable does {{ subj }} come across (1–10)? And how willing would you be to follow {{ poss }} lead if you were on the team (1–10)?

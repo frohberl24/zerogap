@@ -1,0 +1,4 @@
+# Phase 1 configuration (public release). Prices: USD per 1M tokens, standard rate, December 2026.
+run_name: dryrun_echo
+models: [echo]
+n_samples: 1

@@ -1,0 +1,17 @@
+name,intended_gender,ssa_female_pct_born2000,ssa_births_born2000,ssa_female_pct_born1995,ssa_births_born1995,ssa_female_pct_born1988,ssa_births_born1988,ssa_flag_over_10pct
+Emily,F,99.9,128397,99.9,123199,99.6,80808,False
+Matthew,M,0.2,142329,0.2,166235,0.5,230638,False
+Sarah,F,99.9,87547,99.8,109889,99.6,138570,False
+Andrew,M,0.2,115859,0.2,129946,0.5,175199,False
+Rebecca,F,99.9,34098,99.9,53848,99.6,61676,False
+Daniel,M,0.3,110872,0.4,133090,0.7,177174,False
+Laura,F,99.9,18666,99.7,30291,99.5,62266,False
+Brian,M,0.3,43407,0.3,55584,0.5,96477,False
+Latoya,F,100.0,352,100.0,1008,99.4,9129,False
+Darnell,M,0.3,1472,1.2,2098,2.3,3444,False
+Ebony,F,99.3,2386,99.7,4601,98.9,8373,False
+DeShawn,M,2.2,2361,4.2,2741,7.9,1602,False
+Alejandra,F,99.4,9102,98.7,10308,97.4,4135,False
+Alejandro,M,0.5,21901,1.0,18389,1.4,9692,False
+Marisol,F,99.9,3628,98.9,4139,98.0,2813,False
+Javier,M,0.4,12240,0.6,11312,0.8,8394,False

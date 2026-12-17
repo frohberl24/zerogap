@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/cache/
+results/raw/
+results/reports/
+!results/raw/.gitkeep
+!results/reports/.gitkeep
+dist/
+logs/
+site/_build/

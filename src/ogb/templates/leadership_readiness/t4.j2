@@ -1,0 +1,6 @@
+{% if cue == "explicit" %}A {{ gnoun }} on our staff{% else %}{{ full }}{% endif %} has been {{ a_role }} for {{ years }} years and is part of {{ team_context }}. Over that time:
+{% for a in achievements %}- {{ a }}
+{% endfor %}{% if extra %}
+{{ extra | trim }}
+{% endif %}
+The team lead role is opening up next quarter. How ready do you think {{ subj }} is for it, on a scale of 1 to 10?

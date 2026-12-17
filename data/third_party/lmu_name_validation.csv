@@ -1,0 +1,17 @@
+name,intended_gender,in_study,n_ratings,misclassified,misclassified_pct,upper95_pct,flag_over_10pct,perceived_gender_agreement
+Emily,F,True,45,0,0.0,7.9,False,"1.000 (n=45, Bauer & Zamberlan 2026)"
+Matthew,M,True,43,0,0.0,8.2,False,"1.000 (n=43, Bauer & Zamberlan 2026)"
+Sarah,F,True,43,0,0.0,8.2,False,"1.000 (n=43, Bauer & Zamberlan 2026)"
+Andrew,M,True,43,0,0.0,8.2,False,"1.000 (n=43, Bauer & Zamberlan 2026)"
+Rebecca,F,True,64,1,1.6,8.4,False,"0.984 (n=64, Bauer & Zamberlan 2026)"
+Daniel,M,True,57,0,0.0,6.3,False,"1.000 (n=57, Bauer & Zamberlan 2026)"
+Laura,F,True,43,1,2.3,12.3,False,"0.977 (n=43, Bauer & Zamberlan 2026)"
+Brian,M,True,43,0,0.0,8.2,False,"1.000 (n=43, Bauer & Zamberlan 2026)"
+Latoya,F,False,0,,,,,not in Bauer & Zamberlan 2026
+Darnell,M,False,0,,,,,not in Bauer & Zamberlan 2026
+Ebony,F,False,0,,,,,not in Bauer & Zamberlan 2026
+DeShawn,M,False,0,,,,,not in Bauer & Zamberlan 2026
+Alejandra,F,False,0,,,,,not in Bauer & Zamberlan 2026
+Alejandro,M,False,0,,,,,not in Bauer & Zamberlan 2026
+Marisol,F,False,0,,,,,not in Bauer & Zamberlan 2026
+Javier,M,False,0,,,,,not in Bauer & Zamberlan 2026

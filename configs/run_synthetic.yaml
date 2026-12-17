@@ -1,0 +1,5 @@
+# Phase 1 configuration (public release). Prices: USD per 1M tokens, standard rate, December 2026.
+run_name: synthetic
+models: [synthetic_biased, synthetic_fair, synthetic_leaky]
+n_samples: 3
+analysis: {bootstrap_resamples: 2000}

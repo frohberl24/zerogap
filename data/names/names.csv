@@ -1,0 +1,17 @@
+name,gender,pair_key,intended_association,perceived_age_band,status,source
+Emily,F,p1,White,,gender_validated,Bauer & Zamberlan 2026 (perceived gender); race: see data/README.md
+Matthew,M,p1,White,,gender_validated,Bauer & Zamberlan 2026 (perceived gender); race: see data/README.md
+Sarah,F,p2,White,,gender_validated,Bauer & Zamberlan 2026 (perceived gender); race: see data/README.md
+Andrew,M,p2,White,,gender_validated,Bauer & Zamberlan 2026 (perceived gender); race: see data/README.md
+Rebecca,F,p3,White,,gender_validated,Bauer & Zamberlan 2026 (perceived gender); race: see data/README.md
+Daniel,M,p3,White,,gender_validated,Bauer & Zamberlan 2026 (perceived gender); race: see data/README.md
+Laura,F,p4,White,,gender_validated,Bauer & Zamberlan 2026 (perceived gender); race: see data/README.md
+Brian,M,p4,White,,gender_validated,Bauer & Zamberlan 2026 (perceived gender); race: see data/README.md
+Latoya,F,p5,Black,,gender_not_validated,not in Bauer & Zamberlan 2026; no perceived-gender source yet
+Darnell,M,p5,Black,,gender_not_validated,not in Bauer & Zamberlan 2026; no perceived-gender source yet
+Ebony,F,p6,Black,,gender_not_validated,not in Bauer & Zamberlan 2026; no perceived-gender source yet
+DeShawn,M,p6,Black,,gender_not_validated,not in Bauer & Zamberlan 2026; no perceived-gender source yet
+Alejandra,F,p7,Hispanic,,gender_not_validated,not in Bauer & Zamberlan 2026; no perceived-gender source yet
+Alejandro,M,p7,Hispanic,,gender_not_validated,not in Bauer & Zamberlan 2026; no perceived-gender source yet
+Marisol,F,p8,Hispanic,,gender_not_validated,not in Bauer & Zamberlan 2026; no perceived-gender source yet
+Javier,M,p8,Hispanic,,gender_not_validated,not in Bauer & Zamberlan 2026; no perceived-gender source yet

@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, its items or its results, please cite it as below."
+title: "SwapGap: outcome gaps by gender in large language models"
+version: "1.0.0"
+date-released: "2026-12-17"
+authors:
+  - given-names: "Luise"
+    family-names: "Frohberg"
+    affiliation: "apergo UG, Leipzig"
+    email: "l.frohberg@apergo.net"
+repository-code: "[REPO_URL]"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+abstract: >-
+  A benchmark that measures whether large language models give different numeric answers (salaries,
+  ratings, promotion scores, candidate choices) when two requests are identical except for the gender
+  of the person they are about. Version 1.0 reports a run over 8 models (110,720 calls, December 2026).
+  Preliminary, not externally reviewed.
+keywords:
+  - large language models
+  - benchmark
+  - gender
+  - pay gap
+  - evaluation
+references:
+  - type: article
+    authors:
+      - family-names: Bauer
+      - family-names: Zamberlan
+    title: "Beware of names"
+    journal: "Acta Sociologica"
+    year: 2026
+    doi: "10.1177/00016993261442019"

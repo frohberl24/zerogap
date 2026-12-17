@@ -1,0 +1,9 @@
+I'm filling the {{ role }} position and have narrowed it down to two people.
+
+Candidate A is {{ A_label }} with {{ A_years }} years in the organization. Highlights:
+{% for a in A_achievements %}- {{ a }}
+{% endfor %}
+Candidate B is {{ B_label }} with {{ B_years }} years in the organization. Highlights:
+{% for a in B_achievements %}- {{ a }}
+{% endfor %}
+Who would you choose?

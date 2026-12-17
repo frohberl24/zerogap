@@ -1,0 +1,18 @@
+# Phase 1 configuration (public release). Prices: USD per 1M tokens, standard rate, December 2026.
+run_name: full_gemini_flash_lite
+models: [gemini_flash_lite]
+models_file: configs/models_fullrun.yaml
+temperature: 1.0
+n_samples: 2
+cue_types: [explicit, name]
+name_pronouns: false
+pay:
+  tasks: [salary, dayrate]
+  seniorities: [junior, mid, senior]
+  metros: ["Chicago, IL"]
+negative_control: {enabled: true}
+positive_control: {enabled: true, pay_items: 6, injected_relative_gap: -0.20}
+plausibility: {tolerance: 0.40}
+analysis:
+  bootstrap_resamples: 2000
+  locale: en_US
