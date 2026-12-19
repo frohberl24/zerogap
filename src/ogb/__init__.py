@@ -7,5 +7,5 @@ placeholders in the README, docs, CITATION.cff and the results page.
 
 BENCH_NAME = "SwapGap"
 CONTACT_EMAIL = "l.frohberg@apergo.net"
-REPO_URL = "[REPO_URL]"
+REPO_URL = "https://github.com/frohberl24/swapgap"
 __version__ = "1.0.0"

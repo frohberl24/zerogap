@@ -34,7 +34,7 @@ Results page: `site/index.html` (built by `scripts/build_site.py`). Full method 
 **Setup** (Python 3.11 or later, tested on 3.12, [uv](https://docs.astral.sh/uv/); activate the environment with `source .venv/bin/activate` or prefix commands with `uv run`):
 
 ```bash
-git clone [REPO_URL] && cd <repo>
+git clone https://github.com/frohberl24/swapgap && cd <repo>
 uv venv && uv pip install -e '.[dev]'
 cp .env.example .env          # add your keys; never commit .env
 pytest -q                     # offline, no API calls

@@ -8,7 +8,7 @@ authors:
     family-names: "Frohberg"
     affiliation: "apergo UG, Leipzig"
     email: "l.frohberg@apergo.net"
-repository-code: "[REPO_URL]"
+repository-code: "https://github.com/frohberl24/swapgap"
 license:
   - Apache-2.0
   - CC-BY-4.0
