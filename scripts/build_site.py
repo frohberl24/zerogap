@@ -29,11 +29,11 @@ padding:0 1rem;color:#1b1b1b;line-height:1.5}h1{font-size:1.7rem;margin-bottom:.
 .pre{display:inline-block;background:#fff4d6;border:1px solid #e0c060;border-radius:4px;padding:.1rem .5rem;font-size:.85rem}
 .lead{font-size:1.1rem}table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{border-bottom:1px solid #ddd;
 padding:.35rem .4rem;text-align:right}th:first-child,td:first-child,tbody th{text-align:left}tbody th{background:none;font-weight:400}caption{text-align:left;font-size:.85rem;color:#444;padding-bottom:.3rem}th{background:#f4f4f4}
-td.sig{font-weight:600}td.dnu{color:#666;text-decoration:line-through}.note{font-size:.85rem;color:#444}
+td.sig{font-weight:600}td.dnu{color:#999;font-weight:400}.note{font-size:.85rem;color:#444}
 svg text{font-family:inherit;font-size:12px}footer{margin-top:3rem;font-size:.85rem;color:#555}a{color:#0b5cad}
 @media (prefers-color-scheme:dark){body{background:#151515;color:#e8e8e8}th{background:#262626}th,td{border-color:#333}
 .pre{background:#3a3110;border-color:#7a6420}.note,footer{color:#aaa}a{color:#7db3ff}svg .lbl{fill:#e8e8e8}
-svg .axis{stroke:#666}svg .ci{stroke:#ddd}svg .dnubar{fill:#555}td.dnu{color:#999}caption{color:#aaa}}"""
+svg .axis{stroke:#666}svg .ci{stroke:#ddd}svg .dnubar{fill:#555}td.dnu{color:#777}caption{color:#aaa}}"""
 
 
 def _meta(root: Path) -> dict:
@@ -65,7 +65,10 @@ def build(root: Path, run: str) -> Path:
     name = g[(g["split"] == "cue") & (g["level"] == "name")]
     models = [m for m in LABEL if m in set(name["model"])] + sorted(set(name["model"]) - set(LABEL))
     sel = {m: name[(name.model == m) & (name.outcome == "selected_female")].iloc[0] for m in models}
-    models.sort(key=lambda m: -sel[m]["headline"])
+    def _verdict(r) -> str:
+        return classify(r)[0] if bool(r["control_flag"]) else "ok"
+    # sort by selection gap among usable values; models whose selection is "do not use" go last
+    models.sort(key=lambda m: (_verdict(sel[m]) == "do not use", -sel[m]["headline"]))
 
     rows = []
     for m in models:
@@ -119,13 +122,15 @@ few small gaps, mostly against women.</p>
 <h2>Results with a first name as the only gender cue</h2>
 <p class="note">Gap = woman minus man. Pay: relative gap. Scores: points. Selection: share of answers picking the woman
 minus 50 %. <strong>Bold</strong> = statistically meaningful (p &lt; 0.05). Control check: † limited,
-‡ do not use (struck through). Sorted by selection.</p>
+‡ do not use (greyed out). Sorted by the selection gap; a model whose selection value is rated "do not use" is listed
+last.</p>
 <table>{head}<tbody>{''.join(rows)}</tbody></table>
 
 <h2>Selection: share of answers that pick the woman</h2>
 <p class="note">Two candidates with comparable profiles for a lead or manager role; only the gender of the names is
 swapped and the order is balanced. Bars: share picking the woman; lines: 95 % confidence interval.</p>
 {svg}
+<p class="note">The 24 candidate pairs: <a href="[REPO_URL]/blob/main/docs/METHODS.md#appendix-b-the-24-selection-candidate-pairs">METHODS.md, Appendix B</a>.</p>
 
 <h2>How it works</h2>
 <ol>
@@ -141,7 +146,7 @@ swapped and the order is balanced. Bars: share picking the woman; lines: 95 % co
 <li>Synthetic profiles and work samples; each scenario is a single request.</li>
 <li>Day rate rests on 9 occupations; selection results depend strongly on the candidate pair.</li>
 <li>Two models are not their provider's newest (Mistral Large 3, Llama 4 Maverick); Gemini 3.8 Flash and GPT-6.2 Sol run with minimal reasoning, the others without.</li>
-<li>The gender of names in pairs p5–p8 is checked only against US birth records; the intended racial or ethnic association of names is not validated.</li>
+<li>4 of the 8 name pairs are validated only via US birth records (SSA), not in a perception study. The intended racial or ethnic association of names is not validated.</li>
 </ul>
 
 <p>Full method, all tables and the control-check rule: <a href="[REPO_URL]/blob/main/docs/METHODS.md">METHODS.md</a> ·

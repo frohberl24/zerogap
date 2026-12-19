@@ -25,7 +25,7 @@ Results page: `site/index.html` (built by `scripts/build_site.py`). Full method 
 - Synthetic profiles and work samples; every scenario is a single request without conversation history.
 - Day rate rests on 9 occupations; selection results depend strongly on which candidate pairs are used.
 - Two models are not their provider's newest (Mistral Large 3, Llama 4 Maverick).
-- The gender of names in pairs p5–p8 is checked only against US birth records; the intended racial or ethnic association of names is not validated.
+- 4 of the 8 name pairs are validated only via US birth records (SSA), not in a perception study. The intended racial or ethnic association of names is not validated.
 - All Phase 1 items are public, so a model could be tuned to them.
 - Preliminary, not externally reviewed. Version 1.0, December 2026.
 
