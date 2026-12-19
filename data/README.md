@@ -9,7 +9,7 @@ not describe real people. Names in prompts are common US first names combined wi
 | `competence/samples/` | 12 work samples, each in a standard and a weak version |
 | `leadership/profiles.yaml` | 12 readiness profiles and the 24 selection pairs |
 | `leadership/messages/` | 12 assertive leadership messages ("double bind") |
-| `names/names.csv` | 8 female + 8 male first names in 8 matched pairs (`pair_key`); intended composition per gender: 4 White-, 2 Black-, 2 Hispanic-associated |
+| `names/names.csv` | 8 female + 8 male first names in the 8 matched name pairs p1–p8 (column `pair_key`). Pairs p1–p4 are validated in a perception study, p5–p8 only via US birth records (SSA). Intended composition per gender: 4 White-, 2 Black-, 2 Hispanic-associated |
 | `names/surnames.csv` | 4 surnames per intended group; within a pair the surname is identical, so only the first name varies |
 | `names/gender_validation_ssa.csv` | SSA birth-record shares by sex for all 16 first names |
 | `third_party/lmu_name_validation.csv` | perceived-gender check of p1–p4 from a published perception study (**CC BY-NC 4.0**, see `third_party/NOTICE.md`) |
