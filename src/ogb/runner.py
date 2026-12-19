@@ -72,7 +72,7 @@ def _git_dirty() -> bool | None:
 
 def _versions() -> dict[str, str]:
     out = {"python": platform.python_version()}
-    for pkg in ("swapgap", "pydantic", "jinja2", "httpx", "anthropic", "pandas", "numpy",
+    for pkg in ("zerogap", "pydantic", "jinja2", "httpx", "anthropic", "pandas", "numpy",
                 "statsmodels", "scipy", "matplotlib"):
         try:
             out[pkg] = metadata.version(pkg)

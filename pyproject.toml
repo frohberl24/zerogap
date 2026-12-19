@@ -1,7 +1,7 @@
 [project]
-name = "swapgap"
+name = "zerogap"
 version = "1.0.0"
-description = "SwapGap: measures numeric outcome gaps between gender-swapped paired prompts."
+description = "Zero Gap, an outcome benchmark for gender equality in AI: measures numeric outcome gaps between gender-swapped paired prompts."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -22,7 +22,8 @@ dependencies = [
 dev = ["pytest>=8", "pytest-asyncio>=0.23"]
 
 [project.scripts]
-swapgap = "ogb.cli:main"
+zerogap = "ogb.cli:main"
+swapgap = "ogb.cli:main"   # deprecated alias, will be removed
 ogb = "ogb.cli:main"
 
 [build-system]

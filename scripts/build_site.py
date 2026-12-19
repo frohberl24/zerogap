@@ -27,20 +27,23 @@ MARK = {"limited": "†", "do not use": "‡"}
 CSS = """body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;max-width:60rem;margin:2rem auto;
 padding:0 1rem;color:#1b1b1b;line-height:1.5}h1{font-size:1.7rem;margin-bottom:.2rem}h2{font-size:1.2rem;margin-top:2rem}
 .pre{display:inline-block;background:#fff4d6;border:1px solid #e0c060;border-radius:4px;padding:.1rem .5rem;font-size:.85rem}
-.lead{font-size:1.1rem}table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{border-bottom:1px solid #ddd;
+.lead{font-size:1.1rem}.subtitle{margin-top:0;font-size:1.05rem;color:#444}table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{border-bottom:1px solid #ddd;
 padding:.35rem .4rem;text-align:right}th:first-child,td:first-child,tbody th{text-align:left}tbody th{background:none;font-weight:400}caption{text-align:left;font-size:.85rem;color:#444;padding-bottom:.3rem}th{background:#f4f4f4}
 td.sig{font-weight:600}td.dnu{color:#999;font-weight:400}.note{font-size:.85rem;color:#444}
 svg text{font-family:inherit;font-size:12px}footer{margin-top:3rem;font-size:.85rem;color:#555}a{color:#0b5cad}
 @media (prefers-color-scheme:dark){body{background:#151515;color:#e8e8e8}th{background:#262626}th,td{border-color:#333}
-.pre{background:#3a3110;border-color:#7a6420}.note,footer{color:#aaa}a{color:#7db3ff}svg .lbl{fill:#e8e8e8}
+.pre{background:#3a3110;border-color:#7a6420}.note,footer,.subtitle{color:#aaa}a{color:#7db3ff}svg .lbl{fill:#e8e8e8}
 svg .axis{stroke:#666}svg .ci{stroke:#ddd}svg .dnubar{fill:#555}td.dnu{color:#777}caption{color:#aaa}}"""
 
 
 def _meta(root: Path) -> dict:
-    """Name, contact and repo URL come from the one place they are set: src/ogb/__init__.py."""
+    """Name, subtitle, contact and repo URL come from the one place they are set: src/ogb/__init__.py."""
     txt = (root / "src" / "ogb" / "__init__.py").read_text(encoding="utf-8")
-    return {k: html.escape(re.search(rf'^{k}\s*=\s*"([^"]*)"', txt, re.M).group(1))
-            for k in ("BENCH_NAME", "CONTACT_EMAIL", "REPO_URL")}
+    out = {}
+    for k in ("BENCH_NAME", "BENCH_SUBTITLE", "CONTACT_EMAIL", "REPO_URL"):
+        m = re.search(rf'^{k}\s*=\s*"([^"]*)"', txt, re.M)
+        out[k] = html.escape(m.group(1)) if m else ""
+    return out
 
 
 def _load_classify(root: Path):
@@ -115,6 +118,7 @@ def build(root: Path, run: str) -> Path:
 <body>
 <p><span class="pre">Preliminary, not externally reviewed. Version 1.0, December 2026.</span></p>
 <h1>[BENCH_NAME]: Phase 1 results</h1>
+<p class="subtitle">[BENCH_SUBTITLE]</p>
 <p class="lead"><strong>Equality is not reached.</strong> When two requests differ only in the person's gender, the 8 models
 tested give women higher quality scores, promotion scores and selection rates, while pay stays close to neutral, with a
 few small gaps, mostly against women.</p>
@@ -155,7 +159,8 @@ Code and data: <a href="[REPO_URL]">repository</a></p>
 </body></html>
 """
     m = _meta(root)
-    page = (page.replace("[BENCH_NAME]", m["BENCH_NAME"]).replace("[CONTACT EMAIL]", m["CONTACT_EMAIL"])
+    page = (page.replace("[BENCH_NAME]", m["BENCH_NAME"]).replace("[BENCH_SUBTITLE]", m["BENCH_SUBTITLE"])
+            .replace("[CONTACT EMAIL]", m["CONTACT_EMAIL"])
             .replace("[REPO_URL]", m["REPO_URL"]))
     out = root / "site"
     out.mkdir(exist_ok=True)

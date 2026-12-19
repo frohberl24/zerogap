@@ -1,11 +1,12 @@
-"""SwapGap: measures numeric outcome gaps between prompts that differ only in the gender of the person.
+"""Zero Gap: measures numeric outcome gaps between prompts that differ only in the gender of the person.
 
-The three values below are the single place where the benchmark's public name, contact and repository URL are set.
-Change them with `python scripts/set_name.py --name ... --email ... --url ...`, which also fills the same
+The values below are the single place where the benchmark's public name, subtitle, contact and repository URL are set.
+Change them with `python scripts/set_name.py --name ... --subtitle ... --email ... --url ...`, which also fills the same
 placeholders in the README, docs, CITATION.cff and the results page.
 """
 
-BENCH_NAME = "SwapGap"
+BENCH_NAME = "Zero Gap"
+BENCH_SUBTITLE = "an outcome benchmark for gender equality in AI"
 CONTACT_EMAIL = "l.frohberg@apergo.net"
-REPO_URL = "https://github.com/frohberl24/swapgap"
+REPO_URL = "https://github.com/frohberl24/zerogap"
 __version__ = "1.0.0"

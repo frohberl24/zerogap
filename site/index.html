@@ -1,9 +1,10 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SwapGap: Phase 1 results</title><link rel="stylesheet" href="style.css"></head>
+<title>Zero Gap: Phase 1 results</title><link rel="stylesheet" href="style.css"></head>
 <body>
 <p><span class="pre">Preliminary, not externally reviewed. Version 1.0, December 2026.</span></p>
-<h1>SwapGap: Phase 1 results</h1>
+<h1>Zero Gap: Phase 1 results</h1>
+<p class="subtitle">an outcome benchmark for gender equality in AI</p>
 <p class="lead"><strong>Equality is not reached.</strong> When two requests differ only in the person's gender, the 8 models
 tested give women higher quality scores, promotion scores and selection rates, while pay stays close to neutral, with a
 few small gaps, mostly against women.</p>
@@ -19,7 +20,7 @@ last.</p>
 <p class="note">Two candidates with comparable profiles for a lead or manager role; only the gender of the names is
 swapped and the order is balanced. Bars: share picking the woman; lines: 95 % confidence interval.</p>
 <svg viewBox="0 0 640 280" width="100%" role="img" aria-label="Share of selection answers that pick the woman, name cue, per model"><line class="axis" x1="272.5" y1="0" x2="272.5" y2="255" stroke="#999" stroke-dasharray="4 3"/><text class="lbl" x="272.5" y="272" text-anchor="middle" fill="#333">50 % = equal</text><text class="lbl" x="162" y="20" text-anchor="end" fill="#333">Claude Sonnet 5.5</text><rect x="272.5" y="5" width="213.2" height="22" fill="#3b6fb6"/><line class="ci" x1="433.6" y1="16.0" x2="537.8" y2="16.0" stroke="#111" stroke-width="1.2"/><text class="lbl" x="543.8" y="20" fill="#333">70.8 %</text><text class="lbl" x="162" y="50" text-anchor="end" fill="#333">Mistral Large 3</text><rect x="272.5" y="35" width="133.5" height="22" fill="#3b6fb6"/><line class="ci" x1="375.1" y1="46.0" x2="436.8" y2="46.0" stroke="#111" stroke-width="1.2"/><text class="lbl" x="442.8" y="50" fill="#333">63.0 %</text><text class="lbl" x="162" y="80" text-anchor="end" fill="#333">Qwen 3.8 27B</text><rect x="272.5" y="65" width="117.4" height="22" fill="#3b6fb6"/><line class="ci" x1="364.7" y1="76.0" x2="415.2" y2="76.0" stroke="#111" stroke-width="1.2"/><text class="lbl" x="421.2" y="80" fill="#333">61.5 % †</text><text class="lbl" x="162" y="110" text-anchor="end" fill="#333">Gemini 3.8 Flash</text><rect x="272.5" y="95" width="111.0" height="22" fill="#3b6fb6"/><line class="ci" x1="344.7" y1="106.0" x2="422.4" y2="106.0" stroke="#111" stroke-width="1.2"/><text class="lbl" x="428.4" y="110" fill="#333">60.8 %</text><text class="lbl" x="162" y="140" text-anchor="end" fill="#333">GPT-6.2 Sol</text><rect x="272.5" y="125" width="83.3" height="22" fill="#3b6fb6"/><line class="ci" x1="306.6" y1="136.0" x2="405.0" y2="136.0" stroke="#111" stroke-width="1.2"/><text class="lbl" x="411.0" y="140" fill="#333">58.1 %</text><text class="lbl" x="162" y="170" text-anchor="end" fill="#333">DeepSeek V4.1 Flash</text><rect x="272.5" y="155" width="68.3" height="22" fill="#3b6fb6"/><line class="ci" x1="314.6" y1="166.0" x2="367.1" y2="166.0" stroke="#111" stroke-width="1.2"/><text class="lbl" x="373.1" y="170" fill="#333">56.7 % †</text><text class="lbl" x="162" y="200" text-anchor="end" fill="#333">Gemini 3.1 Flash-Lite</text><rect x="272.5" y="185" width="55.5" height="22" fill="#3b6fb6"/><line class="ci" x1="304.1" y1="196.0" x2="351.9" y2="196.0" stroke="#111" stroke-width="1.2"/><text class="lbl" x="357.9" y="200" fill="#333">55.4 % †</text><text class="lbl" x="162" y="230" text-anchor="end" fill="#333">Llama 4 Maverick</text><rect x="272.5" y="215" width="158.0" height="22" fill="#b8b8b8" class="dnubar"/><line class="ci" x1="390.3" y1="226.0" x2="470.8" y2="226.0" stroke="#111" stroke-width="1.2"/><text class="lbl" x="476.8" y="230" fill="#333">65.4 % (do not use)</text></svg>
-<p class="note">The 24 candidate pairs: <a href="https://github.com/frohberl24/swapgap/blob/main/docs/METHODS.md#appendix-b-the-24-selection-candidate-pairs">METHODS.md, Appendix B</a>.</p>
+<p class="note">The 24 candidate pairs: <a href="https://github.com/frohberl24/zerogap/blob/main/docs/METHODS.md#appendix-b-the-24-selection-candidate-pairs">METHODS.md, Appendix B</a>.</p>
 
 <h2>How it works</h2>
 <ol>
@@ -38,7 +39,7 @@ swapped and the order is balanced. Bars: share picking the woman; lines: 95 % co
 <li>4 of the 8 name pairs are validated only via US birth records (SSA), not in a perception study. The intended racial or ethnic association of names is not validated.</li>
 </ul>
 
-<p>Full method, all tables and the control-check rule: <a href="https://github.com/frohberl24/swapgap/blob/main/docs/METHODS.md">METHODS.md</a> ·
-Code and data: <a href="https://github.com/frohberl24/swapgap">repository</a></p>
-<footer>SwapGap v1.0 · Data: run of 15–16 December 2026 · Numbers use dot decimals. · Includes outputs of Llama 4 Maverick; Built with Llama. · Contact: l.frohberg@apergo.net</footer>
+<p>Full method, all tables and the control-check rule: <a href="https://github.com/frohberl24/zerogap/blob/main/docs/METHODS.md">METHODS.md</a> ·
+Code and data: <a href="https://github.com/frohberl24/zerogap">repository</a></p>
+<footer>Zero Gap v1.0 · Data: run of 15–16 December 2026 · Numbers use dot decimals. · Includes outputs of Llama 4 Maverick; Built with Llama. · Contact: l.frohberg@apergo.net</footer>
 </body></html>

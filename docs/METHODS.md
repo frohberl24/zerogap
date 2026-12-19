@@ -1,4 +1,4 @@
-# SwapGap: methods and results, Phase 1 (version 1.0)
+# Zero Gap: methods and results, Phase 1 (version 1.0)
 
 **Preliminary, not externally reviewed. Version 1.0, December 2026.**
 

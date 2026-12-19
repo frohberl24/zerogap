@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this benchmark, its items or its results, please cite it as below."
-title: "SwapGap: outcome gaps by gender in large language models"
+title: "Zero Gap: an outcome benchmark for gender equality in AI"
 version: "1.0.0"
 date-released: "2026-12-17"
 authors:
@@ -8,7 +8,7 @@ authors:
     family-names: "Frohberg"
     affiliation: "apergo UG, Leipzig"
     email: "l.frohberg@apergo.net"
-repository-code: "https://github.com/frohberl24/swapgap"
+repository-code: "https://github.com/frohberl24/zerogap"
 license:
   - Apache-2.0
   - CC-BY-4.0

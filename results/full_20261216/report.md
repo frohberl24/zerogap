@@ -1,4 +1,4 @@
-# SwapGap — run report `full_20261216`
+# Zero Gap — run report `full_20261216`
 
 ## Run metadata
 
